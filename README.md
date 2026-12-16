@@ -6,7 +6,7 @@ An ITIL Incident and Problem Management reference and self-assessment site by **
 - [Open the published website](https://kcwiley.github.io/rca-quality-metrics/)
 - Main page source: [`index.html`](https://github.com/kcwiley/rca-quality-metrics/blob/main/index.html)
 
-## What\x27s Inside
+## What's Inside
 - **Why Current RCA Metrics Fall Short:** Contrasts ticket counts, filing speed, and known-error volume with real causal depth and lasting operational fixes.
 - **Four Core RCA Quality Metrics:** Covers causal graph completeness, separating root causes from triggers and contributing factors, preventive action durability, and measurable business-impact reduction.
 - **Interactive Self-Assessment:** Lets practitioners and learners rate an RCA, inspect score breakdowns, and record gap reflections.
